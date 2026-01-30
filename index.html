@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SPOT WIFI | Internet Rumah</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #2563eb;
+      --secondary: #0ea5e9;
+      --bg: #f8fafc;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* HERO */
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.95;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 32px;
+      background: white;
+      color: var(--primary);
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* SECTION */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 50px;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 35px 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 22px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* PACKAGE */
+    .price {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 15px 0;
+      color: var(--text);
+    }
+
+    /* CONTACT */
+    .contact {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #020617;
+      color: #9ca3af;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 14px;
+    }
+
+    footer span {
+      color: white;
+      font-weight: 600;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SPOT WIFI</h1>
+  <p>Internet Rumah Cepat & Stabil untuk Keluarga Anda</p>
+  <a href="#paket" class="cta">Lihat Paket</a>
+</header>
+
+<section>
+  <h2>Kenapa Pilih SPOT WIFI?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>⚡ Koneksi Stabil</h3>
+      <p>Nonton, belajar, dan kerja dari rumah tanpa gangguan.</p>
+    </div>
+    <div class="card">
+      <h3>🏠 Khusus Rumah</h3>
+      <p>Bandwidth dirancang khusus untuk kebutuhan keluarga.</p>
+    </div>
+    <div class="card">
+      <h3>🛠 Support Lokal</h3>
+      <p>Respon cepat dan teknisi siap datang ke lokasi.</p>
+    </div>
+  </div>
+</section>
+
+<section id="paket">
+  <h2>Paket Internet Rumah</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>10 Mbps</h3>
+      <div class="price">Rp150K</div>
+      <p>Browsing & sosial media</p>
+    </div>
+    <div class="card">
+      <h3>20 Mbps</h3>
+      <div class="price">Rp220K</div>
+      <p>Streaming & belajar online</p>
+    </div>
+    <div class="card">
+      <h3>30 Mbps</h3>
+      <div class="price">Rp300K</div>
+      <p>Keluarga & WFH</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Hubungi Kami</h2>
+  <div class="card contact">
+    <p>📍 Area Layanan: Perumahan & Rumah Tinggal</p>
+    <p>📞 WhatsApp: <strong>0812-3456-789</strong></p>
+    <p>📧 Email: <strong>spotwifi@gmail.com</strong></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>SPOT WIFI</span> — Internet Rumah</p>
+</footer>
+
+</body>
+</html>
